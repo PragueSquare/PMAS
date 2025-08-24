@@ -1,0 +1,4 @@
+ToolSet: w64 6.0 (local)@D:\Programing\C&C++\Compiler\Installation\mingw64
+Options: 
+
+Options:-DCMAKE_MAKE_PROGRAM=D:/Programing/C&C++/Editor/Installation/CLion 2022.2.3/bin/ninja/win/ninja.exe

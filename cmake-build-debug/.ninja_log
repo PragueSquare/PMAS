@@ -1,0 +1,9 @@
+# ninja log v5
+1641	2838	7777376144824269	CMakeFiles/PMAS.dir/plugInComponent/tinyxml2.cpp.obj	5ecc32f16604260
+650	2466	7777376141122040	CMakeFiles/PMAS.dir/model/PetriNet.cpp.obj	bbd269d1f8356340
+287	2332	7777376139755721	CMakeFiles/PMAS.dir/model/ReachabilityGraph.cpp.obj	1ef82ca826e10db0
+859	2263	7777376139091781	CMakeFiles/PMAS.dir/specification/AbstractSyntaxTree.cpp.obj	bd84c58867e65b00
+4741	8651	7777376202897989	PMAS.exe	b6e217da54b5aa44
+129	1849	7777376134550992	CMakeFiles/PMAS.dir/main.cpp.obj	c2f2543457ca3951
+462	1640	7777376132839536	CMakeFiles/PMAS.dir/specification/Formula.cpp.obj	f7e2e02fa1505bce
+2	4741	7777376163775343	CMakeFiles/PMAS.dir/verification/ModelChecking.cpp.obj	bc3dc01be840a4b6
